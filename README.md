@@ -1,4 +1,5 @@
 # cosHUB
+<img width="1226" height="686" alt="image" src="https://github.com/user-attachments/assets/764f7430-1ea9-442f-9f2d-b29e4c2e1b42" />
 
 Scholarship database and discovery dashboard for a high school counseling team.
 It reads a Google Sheet through a service account, surfaces live statistics, and
