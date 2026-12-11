@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#338475">
+  <title>cosHUB — Scholarship Database</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="cosHUB home">
+        <img class="brand-img" src="/logo" alt="cosHUB">
+        <span class="wordmark" aria-hidden="true"><span class="wordmark-cos">cos</span><span class="wordmark-hub">HUB</span></span>
+      </a>
+
+      <span class="topbar-rule" aria-hidden="true"></span>
+
+      <div class="page-title">
+        <span class="eyebrow">Scholarship database manager</span>
+        <span class="page-sub" id="pageSub">Connecting to data source…</span>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="conn" id="connBadge" title="Data source status">
+          <span class="conn-dot" aria-hidden="true"></span>
+          <span id="connLabel">Connecting</span>
+        </span>
+        <button class="btn btn-ghost" id="refreshBtn" type="button">Refresh</button>
+        <button class="btn btn-solid" id="discoverBtn" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          Discover
+        </button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- 01 — Spreadsheet entries -->
+      <section class="panel entries-panel" aria-labelledby="entriesTitle">
+        <header class="panel-head">
+          <div class="panel-heading">
+            <span class="eyebrow"><span class="index">01</span> Spreadsheet</span>
+            <h1 id="entriesTitle">Scholarship entries</h1>
+          </div>
+          <div class="panel-meta">
+            <span class="count" id="entryCount">—</span>
+            <span class="meta-label">entries</span>
+            <span class="meta-rule" aria-hidden="true"></span>
+            <span class="meta-source" id="sourceLabel">—</span>
+          </div>
+        </header>
+
+        <div class="panel-toolbar">
+          <label class="search">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <input id="searchInput" type="search" autocomplete="off" placeholder="Search scholarship, sponsor, type…" aria-label="Search entries">
+            <kbd>/</kbd>
+          </label>
+
+          <div class="chips" id="statusChips" role="group" aria-label="Filter by status">
+            <button class="chip is-active" type="button" data-status="all">All</button>
+            <button class="chip" type="button" data-status="open">Open</button>
+            <button class="chip" type="button" data-status="soon">Due soon</button>
+            <button class="chip" type="button" data-status="upcoming">Upcoming</button>
+            <button class="chip" type="button" data-status="closed">Closed</button>
+          </div>
+
+          <label class="select-wrap">
+            <span class="sr-only">Filter by type</span>
+            <select id="categoryFilter">
+              <option value="all">All types</option>
+            </select>
+          </label>
+
+          <label class="select-wrap">
+            <span class="sr-only">Sort entries</span>
+            <select id="sortSelect">
+              <option value="deadline">Deadline ↑</option>
+              <option value="award">Award ↓</option>
+              <option value="signups">Sign-ups ↓</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+
+          <button class="btn btn-ghost btn-small" id="selectAllBtn" type="button">Select all</button>
+        </div>
+
+        <div class="selection-bar" id="selectionBar" hidden>
+          <span class="selection-count" id="selectionCount">0 selected</span>
+          <div class="selection-side">
+            <span class="selection-progress" id="updateProgress"></span>
+            <button class="btn btn-solid btn-small" id="updateDetailsBtn" type="button">Update details</button>
+            <button class="btn btn-ghost btn-small" id="clearSelectionBtn" type="button">Clear</button>
+          </div>
+        </div>
+
+        <div class="warnings" id="warnings" hidden></div>
+
+        <div class="table-wrap" id="tableWrap">
+          <table class="data-table" id="entriesTable">
+            <colgroup>
+              <col class="col-name">
+              <col class="col-type">
+              <col class="col-award">
+              <col class="col-deadline">
+              <col class="col-signups">
+              <col class="col-status">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Scholarship</th>
+                <th scope="col">Type</th>
+                <th scope="col" class="num">Award</th>
+                <th scope="col">Deadline</th>
+                <th scope="col" class="num">Sign-ups</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="entriesBody"></tbody>
+          </table>
+
+          <div class="state state--empty" id="entriesEmpty" hidden>
+            <span class="state-mark" aria-hidden="true">∅</span>
+            <p class="state-title">No scholarships match</p>
+            <p class="state-copy">Adjust the search or clear the filters to see everything.</p>
+            <button class="btn btn-ghost btn-small" type="button" id="clearFilters">Clear filters</button>
+          </div>
+
+          <div class="state state--error" id="entriesError" hidden>
+            <span class="state-mark" aria-hidden="true">!</span>
+            <p class="state-title">Could not load the spreadsheet</p>
+            <p class="state-copy" id="entriesErrorCopy">Unknown error.</p>
+            <button class="btn btn-ghost btn-small" type="button" id="retryBtn">Try again</button>
+          </div>
+        </div>
+
+        <footer class="panel-foot">
+          <span id="rowRange">Loading…</span>
+          <div class="pager">
+            <button class="pager-btn" id="prevPage" type="button" aria-label="Previous page">←</button>
+            <span id="pageLabel">—</span>
+            <button class="pager-btn" id="nextPage" type="button" aria-label="Next page">→</button>
+          </div>
+        </footer>
+      </section>
+
+      <!-- 02 — Statistics -->
+      <section class="panel stats-panel" aria-labelledby="statsTitle">
+        <header class="panel-head">
+          <div class="panel-heading">
+            <span class="eyebrow"><span class="index">02</span> Overview</span>
+            <h1 id="statsTitle">Scholarship stats</h1>
+          </div>
+          <div class="panel-meta">
+            <span class="meta-label" id="statsScope">All entries</span>
+          </div>
+        </header>
+
+        <div class="stats-scroll" id="statsScroll">
+          <div class="kpis" id="kpis">
+            <article class="kpi"><span class="kpi-label">Scholarships</span><span class="kpi-value">—</span><span class="kpi-note">Loading</span></article>
+            <article class="kpi"><span class="kpi-label">Total aid</span><span class="kpi-value">—</span><span class="kpi-note">Loading</span></article>
+            <article class="kpi"><span class="kpi-label">Due this month</span><span class="kpi-value">—</span><span class="kpi-note">Loading</span></article>
+            <article class="kpi"><span class="kpi-label">Sign-ups</span><span class="kpi-value">—</span><span class="kpi-note">Loading</span></article>
+          </div>
+
+          <section class="stat-block">
+            <div class="block-head">
+              <h2>Deadlines</h2>
+              <span class="block-note">next 6 months</span>
+            </div>
+            <div class="month-chart" id="monthChart"></div>
+          </section>
+
+          <section class="stat-block">
+            <div class="block-head">
+              <h2 id="categoryHeading">Types by sign-ups</h2>
+              <span class="block-note" id="catNote"></span>
+            </div>
+            <div class="cat-chart" id="categoryChart"></div>
+          </section>
+
+          <section class="stat-block">
+            <div class="block-head">
+              <h2>Most sign-ups</h2>
+              <span class="block-note">all time</span>
+            </div>
+            <ol class="rank-list" id="topSignups"></ol>
+          </section>
+
+          <section class="stat-block">
+            <div class="block-head">
+              <h2>Due this month</h2>
+              <span class="block-note" id="dueMonthLabel"></span>
+            </div>
+            <ul class="due-list" id="dueList"></ul>
+          </section>
+        </div>
+
+        <footer class="panel-foot">
+          <span id="statsFoot">—</span>
+          <span class="live-dot" aria-hidden="true"></span>
+        </footer>
+      </section>
+    </main>
+
+    <!-- 03 — Find more awards -->
+    <section class="panel discover-panel" id="discoverPanel" aria-labelledby="discoverPanelTitle">
+      <header class="panel-head">
+        <div class="panel-heading">
+          <span class="eyebrow"><span class="index">03</span> Find more</span>
+          <h1 id="discoverPanelTitle">Search scholarship databases</h1>
+        </div>
+        <div class="panel-meta">
+          <span class="meta-label">Tavily + Gemma</span>
+        </div>
+      </header>
+
+      <div class="discover-panel-toolbar">
+        <form class="discover-form panel-discover-form" id="panelDiscoverForm">
+          <label class="search search--large">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <input id="panelDiscoverQuery" type="text" autocomplete="off" maxlength="200" placeholder="e.g. STEM research programs, debate awards, UK scholarships, US need-based aid…" aria-label="Search for more awards">
+            <button class="btn btn-solid btn-small" id="panelDiscoverSubmit" type="submit">Search databases</button>
+          </label>
+        </form>
+
+        <div class="panel-discover-meta">
+          <div class="chips query-presets" id="panelPresets">
+            <button class="chip" type="button" data-query="STEM research programs for high school students">STEM research</button>
+            <button class="chip" type="button" data-query="debate and public speaking scholarships for Alberta high school students">Debate</button>
+            <button class="chip" type="button" data-query="US university need-based financial aid for Canadian students">US aid</button>
+            <button class="chip" type="button" data-query="UK university undergraduate scholarships for Canadian students">UK</button>
+            <button class="chip" type="button" data-query="humanities and creative writing programs for high school students">Humanities</button>
+          </div>
+          <div class="chips chips--status" id="panelIntegrationChips"></div>
+        </div>
+      </div>
+
+      <div class="discover-panel-note" id="panelDiscoverNote"></div>
+
+      <div class="discover-panel-body">
+        <div class="discover-grid" id="panelDiscoverResults"></div>
+      </div>
+    </section>
+
+    <footer class="statusbar">
+      <span class="statusbar-brand">cosHUB <span class="dim">/ v0.1</span></span>
+      <span class="statusbar-mid" id="statusLine">Loading configuration…</span>
+      <span id="clock">—</span>
+    </footer>
+  </div>
+
+  <!-- Entry detail drawer -->
+  <div class="scrim" id="drawerScrim" hidden></div>
+  <aside class="drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert>
+    <header class="drawer-head">
+      <span class="eyebrow">Entry detail</span>
+      <button class="icon-btn" id="closeDrawer" type="button" aria-label="Close detail">×</button>
+    </header>
+    <div class="drawer-body" id="drawerBody"></div>
+    <footer class="drawer-foot">
+      <button class="btn btn-ghost btn-small" id="copyEntry" type="button">Copy summary</button>
+      <a class="btn btn-solid btn-small" id="drawerLink" href="#" target="_blank" rel="noopener noreferrer">Open application ↗</a>
+    </footer>
+  </aside>
+
+  <!-- Discovery modal -->
+  <div class="scrim" id="modalScrim" hidden></div>
+  <div class="modal" id="discoverModal" role="dialog" aria-modal="true" aria-labelledby="discoverTitle" aria-hidden="true" inert>
+    <header class="modal-head">
+      <div>
+        <span class="eyebrow">Internet research</span>
+        <h2 id="discoverTitle">Find scholarships</h2>
+      </div>
+      <button class="icon-btn" id="closeDiscover" type="button" aria-label="Close discovery">×</button>
+    </header>
+
+    <div class="modal-body">
+      <form class="discover-form" id="discoverForm">
+        <label class="search search--large">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.4 10.4 14 14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <input id="discoverQuery" type="text" autocomplete="off" maxlength="200" placeholder="e.g. STEM scholarships for juniors, deadline March 2027" aria-label="Scholarship search query">
+          <button class="btn btn-solid btn-small" id="discoverSubmit" type="submit">Search</button>
+        </label>
+        <div class="discover-opts">
+          <label class="check">
+            <input type="checkbox" id="useLlm" checked>
+            <span>Structure results with LLM</span>
+          </label>
+          <div class="chips chips--status" id="integrationChips"></div>
+        </div>
+      </form>
+
+      <div class="discover-note" id="discoverNote">
+        Search live scholarship sources, then append verified results straight to the sheet.
+      </div>
+
+      <div class="discover-results" id="discoverResults"></div>
+    </div>
+  </div>
+
+  <!-- Right-click actions -->
+  <div class="context-menu" id="contextMenu" role="menu" aria-label="Scholarship actions" hidden>
+    <span class="context-title" id="contextTitle"></span>
+    <button type="button" role="menuitem" id="contextEdit">Edit details</button>
+    <button type="button" role="menuitem" id="contextDelete">Delete entry</button>
+  </div>
+
+  <!-- Manual edit modal -->
+  <div class="scrim" id="editScrim" hidden></div>
+  <div class="modal modal--edit" id="editModal" role="dialog" aria-modal="true" aria-labelledby="editTitle" aria-hidden="true" inert>
+    <header class="modal-head">
+      <div>
+        <span class="eyebrow">Manual edit</span>
+        <h2 id="editTitle">Edit scholarship</h2>
+      </div>
+      <button class="icon-btn" id="closeEdit" type="button" aria-label="Close editor">×</button>
+    </header>
+    <form class="modal-body edit-form" id="editForm">
+      <label class="field">
+        <span>Scholarship name</span>
+        <input id="editName" type="text" maxlength="200" required>
+      </label>
+      <div class="edit-grid">
+        <label class="field">
+          <span>Money</span>
+          <input id="editMoney" type="text" maxlength="120" placeholder="e.g. $5,000 or Varies">
+        </label>
+        <label class="field">
+          <span>Application link</span>
+          <input id="editUrl" type="url" placeholder="https://…">
+        </label>
+        <label class="field">
+          <span>Applications open</span>
+          <input id="editOpens" type="date">
+        </label>
+        <label class="field">
+          <span>Deadline</span>
+          <input id="editDeadline" type="date">
+        </label>
+      </div>
+      <label class="field">
+        <span>Description</span>
+        <textarea id="editDescription" rows="4" maxlength="2000" placeholder="Short factual summary"></textarea>
+      </label>
+      <label class="field">
+        <span>Tags</span>
+        <input id="editTags" type="text" maxlength="500" placeholder="STEM; Edmonton; Old Scona">
+      </label>
+      <div class="modal-actions">
+        <button class="btn btn-ghost btn-small" id="cancelEdit" type="button">Cancel</button>
+        <button class="btn btn-solid btn-small" id="saveEdit" type="submit">Save changes</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.local
+
+# Google service account keys — never commit these.
+service-account*.json
+google-credentials*.json
+old-scona-*.json
+
+
+# Local demo additions
+.data/
+
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+
+# Compiled local app (contains .env and service account credentials)
+compiled/

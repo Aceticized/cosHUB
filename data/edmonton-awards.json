@@ -1,0 +1,378 @@
+[
+  {
+    "name": "Alexander Rutherford Scholarship",
+    "money": "Up to $2,500",
+    "appsOpen": "2026-08-01",
+    "appsDeadline": "",
+    "description": "This award recognizes academic achievement for Alberta senior high school students pursuing post-secondary education. Applicants must be enrolled full-time in post-secondary and have their official high school transcripts available to apply. Apply: https://studentaid.alberta.ca/scholarships-and-awards/alexander-rutherford-scholarship",
+    "tags": "Provincial; Academic; Alberta; Edmonton; Old Scona"
+  },
+  {
+    "name": "Alberta Citizenship Award",
+    "money": "Up to $7,000",
+    "appsOpen": "",
+    "appsDeadline": "2027-06-01",
+    "description": "School-nominated Grade 12 award for citizenship, leadership, and community service. Each high school selects one nominee, and top provincial recipients receive $7,000. Ask Old Scona's counselling office about the internal nomination deadline. Apply: https://studentaid.alberta.ca/scholarships/alberta-citizenship-award",
+    "tags": "Provincial; Leadership; Community Service; Old Scona"
+  },
+  {
+    "name": "University of Alberta Entrance Scholarship Application",
+    "money": "Varies",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-01-10",
+    "description": "One Awards Hub application covers UAlberta's application-based entrance scholarships for academics, leadership, and financial need. Admission-based awards are automatic. Apply by Jan 10, 2027. Apply: https://www.ualberta.ca/en/admissions/tuition-and-scholarships/entrance-scholarships/index.html",
+    "tags": "University Entrance; Edmonton; UAlberta; Old Scona"
+  },
+  {
+    "name": "University of Alberta Academic Excellence Scholarship",
+    "money": "Up to $6,000",
+    "appsOpen": "",
+    "appsDeadline": "2027-03-01",
+    "description": "Automatic entrance award for top admission averages (roughly the top 5% by faculty). There is no separate scholarship application; apply for Fall 2027 admission by March 1. Apply: https://www.ualberta.ca/en/admissions/tuition-and-scholarships/entrance-scholarships/index.html",
+    "tags": "University Entrance; Academic; STEM; UAlberta; Old Scona"
+  },
+  {
+    "name": "University of Calgary Undergraduate Entrance Awards",
+    "money": "Varies",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-03-01",
+    "description": "One application covers UCalgary entrance scholarships, awards, and bursaries for high school applicants. Automatic admission awards are also considered. Apply by March 1, 2027. Apply: https://www.ucalgary.ca/registrar/finances/awards",
+    "tags": "University Entrance; Calgary; All Programs"
+  },
+  {
+    "name": "MacEwan University Chancellor's Scholarship Series",
+    "money": "Varies",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-03-01",
+    "description": "Automatic entrance scholarship series for domestic students entering a MacEwan degree, with tiers based on admission average. Apply for Fall 2027 admission by March 1. Apply: https://www.macewan.ca/apply-enrol/fees-finances/scholarships-awards-bursaries/entrance-scholarships",
+    "tags": "University Entrance; Edmonton; Academic; MacEwan"
+  },
+  {
+    "name": "NAIT Entrance Awards",
+    "money": "Varies",
+    "appsOpen": "2026-11-02",
+    "appsDeadline": "2027-03-31",
+    "description": "One application for NAIT entrance awards for new degree, diploma, certificate, and apprenticeship students. Some donor scholarships close earlier, often Feb 12. Apply: https://www.nait.ca/nait/admissions/financial-planning/student-awards-funding-options/entrance-awards",
+    "tags": "College + Trades; Edmonton; NAIT; Entrance"
+  },
+  {
+    "name": "Concordia University of Edmonton Entrance Scholarship",
+    "money": "$1,000–$2,000+",
+    "appsOpen": "",
+    "appsDeadline": "2027-04-01",
+    "description": "Automatic entrance scholarships for high school students with a 75%+ award average. Named awards include the $2,000 Armbruster and $1,000 Melba Willie scholarships. Apply for admission by April 1, 2027. Apply: https://concordia.ab.ca/student-services/financial-aid/scholarships-awards/future-students",
+    "tags": "University Entrance; Edmonton; Concordia; Academic"
+  },
+  {
+    "name": "The King's University Competitive Awards",
+    "money": "Varies",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "2027-03-26",
+    "description": "One application window for King's competitive scholarships and bursaries; automatic admission scholarships are also available. Apply by March 26, 2027 for Fall 2027. Apply: https://www.kingsu.ca/services/financial-aid/scholarships/competitive",
+    "tags": "University Entrance; Edmonton; King's; Need-Based"
+  },
+  {
+    "name": "Schulich Leader Scholarship",
+    "money": "Up to $120,000",
+    "appsOpen": "",
+    "appsDeadline": "2027-01-27",
+    "description": "Canada's largest STEM entrance scholarship: $120,000 for engineering or $100,000 for other eligible STEM programs. Each high school nominates one graduating student; ask Old Scona to nominate you by Jan 27, 2027. Nominated students then complete the application by Feb 17, 2027. Apply: https://schulichleaders.com/high-school-nomination-process",
+    "tags": "STEM; National; Old Scona; School Nomination"
+  },
+  {
+    "name": "Horatio Alger Canadian Scholarship",
+    "money": "Up to $25,000",
+    "appsOpen": "2027-01-01",
+    "appsDeadline": "2027-03-31",
+    "description": "Need-based national scholarship for Grade 11 students with a 70%+ average, household income under $80,000, and evidence of overcoming adversity. Apply Jan 1–Mar 31, 2027. Apply: https://horatioalger.ca/scholarships-and-services/scholarships",
+    "tags": "Need-Based; National; Grade 11; Leadership"
+  },
+  {
+    "name": "Kin Canada Bursary",
+    "money": "$1,000",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-02-01",
+    "description": "Kin Canada bursary for graduating high school or post-secondary students, based on community involvement and financial need. A local Kin club endorses applicants. Apply by Feb 1, 2027. Apply: https://www.kincanada.ca/bursaries",
+    "tags": "Need-Based; National; Community Service"
+  },
+  {
+    "name": "Edmonton Community Foundation Hilltop Awards & Bursaries",
+    "money": "Up to $6,000",
+    "appsOpen": "2027-03-15",
+    "appsDeadline": "2027-05-15",
+    "description": "ECF's Hilltop Awards and Bursaries support about 150 community-minded students from Edmonton and northern Alberta with financial need. One application; awards range from $1,000 to $6,000. Apply: https://ecf.ca/student-awards/hilltop-awards-and-bursaries",
+    "tags": "Local; Need-Based; Edmonton; Community Service"
+  },
+  {
+    "name": "Nancy Fairley Scholarship",
+    "money": "$3,000",
+    "appsOpen": "2027-03-31",
+    "appsDeadline": "2027-06-30",
+    "description": "Three $3,000 awards for students completing a full IB program at an Edmonton Public or Catholic school. Students are nominated by their IB English 30 teacher, and strong academics and leadership matter. Old Scona IB students should talk to their English teacher. Apply: https://ecf.ca/student-awards/nancy-fairley-scholarship",
+    "tags": "Local; IB; Old Scona; Academic"
+  },
+  {
+    "name": "Esther and Peter Cunliffe Scholarship",
+    "money": "$3,000",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "For a graduating Edmonton Public Schools student with excellent academics, leadership, and financial need who will attend UAlberta, NAIT, or MacEwan. Requires principal support and references. Applications open Feb 2027; confirm the late-April deadline on EPSB's page. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/estherandpetercunliffe",
+    "tags": "Local; EPSB; Need-Based; Old Scona; UAlberta"
+  },
+  {
+    "name": "Catherine and Robert Povaschuk Scholarship",
+    "money": "$1,500 each",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "Three $1,500 awards for graduating EPSB students with honours standing, demonstrated extracurricular and community impact, and conditional acceptance to UAlberta. Past recipients include Old Scona students. Applications open Feb 2027; confirm the late-April deadline. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/catherineandrobertpovaschuk",
+    "tags": "Local; EPSB; Academic; UAlberta; Old Scona"
+  },
+  {
+    "name": "Sandra B. Woitas Scholarship",
+    "money": "$1,000",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "For a graduating EPSB student who has attended Edmonton Public schools for 4+ years, demonstrates financial need and volunteerism, and has conditional acceptance to an Edmonton post-secondary. Applications open Feb 2027. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/sandrabwoitas",
+    "tags": "Local; EPSB; Need-Based; Community Service; Old Scona"
+  },
+  {
+    "name": "Betty Finch Scholarship",
+    "money": "Up to $4,000",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "Up to $4,000 for a graduating EPSB student with a learning disability and financial need, plus conditional acceptance and a reference. Applications open Feb 2027; confirm the late-April deadline on EPSB's page. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/bettyfinch",
+    "tags": "Local; EPSB; Accessibility; Need-Based; Old Scona"
+  },
+  {
+    "name": "James P. Jones Scholarship",
+    "money": "$600",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "For a graduating EPSB student taking 30-level French courses who shows strong academics, citizenship, and a commitment to continuing French after high school. Applications open Feb 2027. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/jamespjones",
+    "tags": "Local; EPSB; French; Academic; Old Scona"
+  },
+  {
+    "name": "Garth Worthington Memorial Scholarship",
+    "money": "$600",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "For an EPSB high school student with financial need and outstanding vocal performance who is actively pursuing music studies. Requires a reference and a short performance video. Applications open Feb 2027. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/garthworthington",
+    "tags": "Local; EPSB; Arts; Music; Need-Based; Old Scona"
+  },
+  {
+    "name": "Ben Sauvé Artstrek Bursary",
+    "money": "Artstrek tuition",
+    "appsOpen": "2027-02-01",
+    "appsDeadline": "",
+    "description": "Covers Theatre Alberta Artstrek summer theatre school tuition for an EPSB senior high student with financial need and demonstrated achievement in drama. Applications open Feb 2027. Apply: https://epsb.ca/schools/goingtoschool/awards/communityawards/bensauve",
+    "tags": "Local; EPSB; Arts; Theatre; Need-Based; Old Scona"
+  },
+  {
+    "name": "Edmonton Music & Speech Arts Festival Scholarships",
+    "money": "Varies",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-05",
+    "description": "Edmonton's 119th music and speech arts festival (formerly the Kiwanis Music Festival) offers scholarship classes and awards for performers. Registration closes Feb 5, 2027; the festival runs Apr 19–May 1. Apply: https://www.emsaf.ca",
+    "tags": "Arts; Local; Music; Old Scona"
+  },
+  {
+    "name": "Indspire Building Brighter Futures",
+    "money": "Varies",
+    "appsOpen": "2027-05-01",
+    "appsDeadline": "2027-08-01",
+    "description": "One application covers Indspire's bursaries and scholarships for First Nations, Inuit, and Métis students in college, university, trades, or technology. Students starting post-secondary in fall 2027 should apply after the cycle opens May 1, 2027; later rounds close Nov 1 and Feb 1. Apply: https://indspire.ca/apply-now",
+    "tags": "Indigenous; National; Need-Based; Post-Secondary"
+  },
+  {
+    "name": "Zonta Young Women in Leadership Award",
+    "money": "US$1,000–$5,000",
+    "appsOpen": "",
+    "appsDeadline": "",
+    "description": "Zonta's Young Women in Leadership Award recognizes women aged 16–19 for volunteerism and leadership. Applications start with the local Zonta club; confirm the Edmonton club deadline, which is often in late January. Apply: https://www.zonta.org/Web/Programs/Education/Zonta_Young_Women_in_Leadership_Award",
+    "tags": "Leadership; National; Young Women; Community Service"
+  },
+  {
+    "name": "Alberta Blue Cross Barrier-Free Learning Grant (NAIT)",
+    "money": "$1,250",
+    "appsOpen": "2026-11-02",
+    "appsDeadline": "2027-02-12",
+    "description": "NAIT's Alberta Blue Cross Barrier-Free Learning Grant supports students with a prolonged or persistent disability in computer studies, technical studies, or related certificate, diploma, or degree programs. Apply through NAIT awards by Feb 12, 2027. Apply: https://www.nait.ca/nait-applications/scholarships-bursaries",
+    "tags": "Accessibility; STEM; NAIT; Edmonton"
+  },
+  {
+    "name": "UBC Centennial Scholars Entrance Award",
+    "money": "Up to $80,000",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2026-12-11",
+    "description": "Need-based entrance award for Canadian students entering UBC directly from high school with strong academics and financial need; awards range from one-time to renewable, up to $80,000. The extended 2027 deadline is Dec 11, 2026. Apply: https://you.ubc.ca/financial-planning/scholarships-awards-canadian-students/entrance-award",
+    "tags": "University Entrance; British Columbia; UBC; Need-Based; Old Scona"
+  },
+  {
+    "name": "McGill Major Entrance Scholarship",
+    "money": "$3,000–$12,000",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-02-07",
+    "description": "McGill's major entrance scholarships are renewable awards of $3,000, $5,000, $10,000, or $12,000 for Canadian high school applicants outside Ontario and Quebec. A separate application is required by Feb 7, 2027. Apply: https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/entrance-scholarships",
+    "tags": "University Entrance; Quebec; McGill; Academic; Leadership"
+  },
+  {
+    "name": "McGill Entrance Bursary Program",
+    "money": "Need-based",
+    "appsOpen": "2026-11-17",
+    "appsDeadline": "2027-06-30",
+    "description": "Need-based entrance bursary for low- and modest-income students entering McGill; apply through Minerva after admission. The 2027 application opens Nov 17, 2026 and closes June 30, 2027. Apply: https://www.mcgill.ca/studentaid/scholarships-aid/future-undergrads/need",
+    "tags": "University Entrance; Quebec; McGill; Need-Based"
+  },
+  {
+    "name": "University of Waterloo President's Scholarship of Distinction",
+    "money": "$2,000",
+    "appsOpen": "",
+    "appsDeadline": "",
+    "description": "Automatic entrance scholarship for first-year Waterloo students with an early-May admission average of 95% or higher; no separate application. A $1,500 research or international experience award is available after first year. Apply: https://uwaterloo.ca/future-students/financing/scholarships",
+    "tags": "University Entrance; Ontario; Waterloo; STEM; Automatic"
+  },
+  {
+    "name": "University of Toronto Awards Profile",
+    "money": "Varies",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-01",
+    "description": "U of T's Awards Profile is the single application for many application-based scholarships and financial aid; automatic entrance awards are based on admission. Submit the profile by Feb 1, 2027. Apply: https://future.utoronto.ca/scholarships",
+    "tags": "University Entrance; Ontario; U of T; Humanities; STEM"
+  },
+  {
+    "name": "Western University National Scholarship",
+    "money": "Up to $100,000",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-14",
+    "description": "Western's National Scholarship Program recognizes all-round excellence, leadership, and community service; awards include the $100,000 Neen Hodgins National Entrance Scholarship. Requires school nomination and application by Feb 14, 2027. Apply: https://registrar.uwo.ca/student_finances/scholarships_awards/admission/national_scholarship_program.html",
+    "tags": "University Entrance; Ontario; Western; Leadership; School Nomination; Old Scona"
+  },
+  {
+    "name": "McMaster University Entrance Awards",
+    "money": "Varies",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-19",
+    "description": "McMaster entrance scholarships and bursaries include automatic admission awards and application-based faculty awards. The common entrance award application is due Feb 19, 2027. Apply: https://registrar.mcmaster.ca/entrance-awards",
+    "tags": "University Entrance; Ontario; McMaster; STEM; Need-Based"
+  },
+  {
+    "name": "University of Alberta Scholastic Distinction Scholarship",
+    "money": "Up to $50,000",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-01-10",
+    "description": "UAlberta's most prestigious entrance competition recognizes top academic students (roughly 95%+ averages) with up to $50,000 across four years. Apply through the UAlberta entrance scholarship application by Jan 10, 2027. Apply: https://www.ualberta.ca/en/admissions/tuition-and-scholarships/entrance-scholarships/index.html",
+    "tags": "University Entrance; Academic; STEM; Humanities; UAlberta; Old Scona"
+  },
+  {
+    "name": "Stanford University Need-Based Financial Aid",
+    "money": "Need-based",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-02-15",
+    "description": "Stanford meets full demonstrated financial need for admitted international students; there is no merit scholarship application. International Regular Decision financial aid documents are due Feb 15, 2027. Apply: https://financialaid.stanford.edu/undergrad/apply/requirements/rd_international.html",
+    "tags": "US; Need-Based; Stanford; Financial Aid; Top University"
+  },
+  {
+    "name": "Harvard College Financial Aid",
+    "money": "Need-based",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-02-01",
+    "description": "Harvard meets full demonstrated need for admitted students, including international students, with no merit aid. Regular Decision financial aid forms are due Feb 1, 2027. Apply: https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+    "tags": "US; Need-Based; Ivy League; Harvard; Financial Aid"
+  },
+  {
+    "name": "Yale University Need-Based Financial Aid",
+    "money": "Need-based",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-15",
+    "description": "Yale's need-based financial aid is available to international students and meets full demonstrated need. The Regular Decision financial aid priority deadline is Feb 15, 2027. Apply: https://finaid.yale.edu/apply/prospective",
+    "tags": "US; Need-Based; Ivy League; Yale; Financial Aid"
+  },
+  {
+    "name": "Princeton University Financial Aid",
+    "money": "Need-based",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-01",
+    "description": "Princeton meets full demonstrated need for admitted international students through grants, with no merit component. The Regular Decision financial aid application is due Feb 1, 2027. Apply: https://finaid.princeton.edu/apply-aid-prospective-students",
+    "tags": "US; Need-Based; Ivy League; Princeton; Financial Aid"
+  },
+  {
+    "name": "UC Berkeley Regents' & Chancellor's Scholarship",
+    "money": "Varies",
+    "appsOpen": "2026-08-01",
+    "appsDeadline": "2026-11-30",
+    "description": "UC Berkeley's most prestigious undergraduate scholarship; all applicants, including international students, are automatically considered. The Fall 2027 UC application deadline was Nov 30, 2026, so this cycle is closed. Apply: https://financialaid.berkeley.edu/types-of-aid-at-berkeley/scholarships/regents-and-chancellors-scholarship",
+    "tags": "US; UC Berkeley; Leadership; Automatic; Top University"
+  },
+  {
+    "name": "Cambridge Trust Undergraduate Scholarship",
+    "money": "Full fees + maintenance",
+    "appsOpen": "",
+    "appsDeadline": "2027-01-06",
+    "description": "Cambridge Trust scholarships support outstanding international undergraduates at Cambridge and can cover international fees plus maintenance. There is no separate scholarship form; apply for Cambridge admission by your course's funding deadline, typically early January 2027. Apply: https://www.cambridgetrust.org/undergraduate-applicants",
+    "tags": "UK; Cambridge; International; Academic; Need-Based"
+  },
+  {
+    "name": "Imperial Inspires Scholarship",
+    "money": "£15,000/year",
+    "appsOpen": "",
+    "appsDeadline": "2027-02-05",
+    "description": "Imperial Inspires Scholarships provide £15,000 per year to international undergraduates paying overseas fees across Engineering, Natural Sciences, Medicine, and the Business School. Eligible offer holders are invited to apply by Feb 5, 2027. Apply: https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/",
+    "tags": "UK; Imperial College London; STEM; International"
+  },
+  {
+    "name": "UCL Global Undergraduate Scholarship",
+    "money": "Full tuition",
+    "appsOpen": "",
+    "appsDeadline": "",
+    "description": "UCL's Global Undergraduate Scholarship supports international students from lower-income backgrounds with full tuition, and some awards include maintenance. The 2027 deadline has not been announced; the last cycle closed Apr 27, 2026. Apply: https://www.ucl.ac.uk/scholarships/global-undergraduate-scholarship",
+    "tags": "UK; UCL; Need-Based; International"
+  },
+  {
+    "name": "MIT Research Science Institute (RSI)",
+    "money": "Free",
+    "appsOpen": "",
+    "appsDeadline": "2026-12-11",
+    "description": "MIT's Research Science Institute is a free six-week summer research program for rising seniors, with a 2027 expansion at Stanford. The 2027 application closes Dec 11, 2026; international students apply through their country's selection process. Apply: https://www.cee.org/programs/research-science-institute",
+    "tags": "Research; STEM; MIT; Stanford; Grade 11; Old Scona"
+  },
+  {
+    "name": "Summer Science Program (SSP)",
+    "money": "Paid; aid available",
+    "appsOpen": "2027-01-04",
+    "appsDeadline": "2027-01-31",
+    "description": "The Summer Science Program is a five-week residential research program for rising seniors in astrophysics, biochemistry, genomics, or cell biology. The 2027 application opens Jan 4; the international deadline is expected in late January, with need-based aid available. Apply: https://ssp.org",
+    "tags": "Research; STEM; Summer Program; Grade 11; Old Scona"
+  },
+  {
+    "name": "Iowa Young Writers' Studio",
+    "money": "Aid available",
+    "appsOpen": "2027-01-25",
+    "appsDeadline": "2027-02-07",
+    "description": "The Iowa Young Writers' Studio is a two-week residential creative writing program for grades 10–12, with courses in fiction, poetry, playwriting, and TV writing. The 2027 application runs Jan 25–Feb 7, 2027, with need-based aid available. Apply: https://iyws.iowa.edu/",
+    "tags": "Humanities; Writing; Summer Program; Grade 10-12; Old Scona"
+  },
+  {
+    "name": "Scholastic Art & Writing Awards",
+    "money": "Up to $12,500",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-01-04",
+    "description": "The Scholastic Art & Writing Awards recognize creative work from grades 7–12 in the U.S. and Canada (excluding Quebec), with senior portfolio scholarships up to $12,500. Regional deadlines run Dec 1, 2026–Jan 4, 2027; confirm Edmonton's exact date. Apply: https://www.artandwriting.org/",
+    "tags": "Humanities; Writing; Arts; National; Old Scona"
+  },
+  {
+    "name": "Optimist International Oratorical Contest",
+    "money": "Up to $2,500",
+    "appsOpen": "2026-10-01",
+    "appsDeadline": "2027-02-01",
+    "description": "Optimist International's oratorical contest awards district scholarships of $2,500, $1,500, and $1,000, with a chance to advance to world championships. Students enter through a local Optimist club; club deadlines vary and are often in early February. Apply: https://www.optimist.org/what-we-do/youth-programs/oratorical-contest/",
+    "tags": "Debate; Public Speaking; Leadership; Local; Old Scona"
+  },
+  {
+    "name": "ADSA Ann Bradley Award",
+    "money": "Award/trophy",
+    "appsOpen": "",
+    "appsDeadline": "",
+    "description": "The Alberta Debate and Speech Association's Ann Bradley Award recognizes a senior high student for enthusiasm and commitment to both debate and speech. Awards are presented at the provincial tournament; ask the Old Scona debate coach about nominations. Apply: https://www.albertadebate.com/awards",
+    "tags": "Debate; Leadership; Provincial; Old Scona"
+  }
+]
